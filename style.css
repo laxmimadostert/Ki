@@ -1,0 +1,110 @@
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background:#eddecf; ;
+    color: black;
+    padding: 20px;
+}
+header ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+h1{
+    text-align: center;
+    color: rgb(20, 20, 22);
+}
+p{ 
+    text-align: center;
+
+}
+.kind img{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    border:4px solid rgb(red, green, blue);
+}
+
+.kind{
+    background-color: white;
+    width: 400px;
+    height: 300px;
+    margin: 50px;
+    padding: 10px;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    background-image: linear-gradient(135deg,rgb(193, 99, 99),rgb(172, 172, 184));
+    position: relative;
+    
+}
+button {background-color: blueviolet;
+    color: azure;
+    position: absolute;
+    bottom: 20px;
+    left: 40%;
+}
+button:hover {
+    background-color: rgb(36, 36, 49);
+    color: azure;
+}
+.eltern{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+ul.jasmin{
+    font-weight: bold;
+}
+.video{
+    text-align: center;
+
+}
+video{
+    width: 500px;
+}
+.prompt li{
+    margin-bottom: 20px;
+}
+.prompt img{
+    width: 25px;
+}
+.prompt a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+
+}
+.prompt ul{
+    list-style: none;
+}
+table,tr,td{
+    border:1px solid black;
+    border-collapse: collapse;
+    padding: 5px;
+
+}
+table{
+    margin-bottom: 100px;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+.Text{
+    font-weight: bold;
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 100px
+
+}
+
+body{
+        margin: 0%;
+    }
